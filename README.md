@@ -137,15 +137,15 @@ A simple and interactive tic-tac-toe game built using HTML, CSS, and JavaScript.
       return;
     }
 
-    currentPlayer = currentPlayer === "X" ? "O" : "X";
-    statusText.textContent = `Player ${currentPlayer}'s turn`;
+    currentPlayer=currentPlayer==="X"?"O":"X";
+    statusText.textContent =`Player ${currentPlayer}'s turn`;
   }
 
-  function resetGame() {
-    currentPlayer = "X";
-    gameActive = true;
-    gameState = ["", "", "", "", "", "", "", "", ""];
-    statusText.textContent = "Player X's turn";
+  function resetGame(){
+    currentPlayer="X";
+    gameActive=true;
+    gameState=["", "", "", "", "", "", "", "", ""];
+    statusText.textContent="Player X's turn";
     createBoard();
   }
 
